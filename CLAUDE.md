@@ -1,6 +1,5 @@
 # TerminalRSS — Rules for Claude
 
-<!-- HARNESS:BEGIN — managed by claude-harness, do not edit this block -->
 
 Inherits every rule in `~/.claude/CLAUDE.md` and `~/claude-projects/CLAUDE.md`. Only project deltas go below; duplicating global rules makes maintenance lossy.
 
@@ -13,7 +12,6 @@ Inherits every rule in `~/.claude/CLAUDE.md` and `~/claude-projects/CLAUDE.md`. 
 1. **Assess blast radius before broad changes** — if a task touches 10+ files, consider breaking it up.
 2. **Structural/architectural changes** — suggest new rules and wait for review before restructuring.
 
-<!-- HARNESS:END -->
 
 ---
 
