@@ -37,18 +37,31 @@ TerminalRSS is a personal RSS reader for macOS, styled like a terminal. It rende
 
 ### Key Files
 
+All under `Sources/TerminalRSS/`; tests in `tests/TerminalRSSTests/`.
+
 | File | Responsibility |
 |------|---------------|
 | `App.swift` | Entry point, window setup |
+| `TerminalTheme.swift` | Bloomberg-style palette and fonts |
 | `Models/Feed.swift` | RSS/Atom feed data model |
 | `Models/FeedItem.swift` | Individual article model |
 | `Models/FeedStore.swift` | Persistence + feed management |
+| `Models/DateFilter.swift` | Time-window filter (1H … 24H) |
+| `Models/MarketData.swift`, `Models/MarketStore.swift` | Quotes, indices and the watchlist |
 | `Utilities/FeedParser.swift` | XMLParser-based RSS/Atom parser |
-| `Utilities/MarkdownRenderer.swift` | HTML-to-markdown + SwiftUI rendering |
+| `Utilities/HTMLRenderer.swift` | Article HTML to content blocks for SwiftUI |
+| `Utilities/ArticleRanker.swift` | Clusters the same story across sources and ranks it |
+| `Utilities/TopicClassifier.swift` | Groups ranked clusters by topic |
+| `Utilities/MoltbookFetcher.swift` | Moltbook posts as a feed |
+| `Utilities/URLSafety.swift` | `URL.isWebURL`: only http/https from untrusted feed text may be opened or loaded |
+| `Views/ContentView.swift` | Main layout (sidebar + detail) |
 | `Views/FeedListView.swift` | Sidebar feed list |
 | `Views/ArticleListView.swift` | Article list for selected feed |
 | `Views/ArticleDetailView.swift` | Full article content view |
-| `Views/ContentView.swift` | Main layout (sidebar + detail) |
+| `Views/WebBrowserView.swift` | In-app WKWebView with terminal chrome |
+| `Views/DateFilterBar.swift` | The date-filter presets |
+| `Views/MarketDashboardStrip.swift`, `Views/MarketPanel.swift`, `Views/SparklineChart.swift` | Market strip, watchlist panel, sparklines |
+| `Views/TabbedUtilityPanel.swift`, `Views/WorldClocksPanel.swift` | Health / portfolio / hotkeys tabs, world clocks |
 
 ### Recent Debugging Lessons
 
