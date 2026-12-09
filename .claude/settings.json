@@ -1,29 +1,6 @@
 {
   "effortLevel": "high",
   "alwaysThinkingEnabled": true,
-  "permissions": {
-    "allow": [
-      "Bash(*)",
-      "Edit",
-      "Write",
-      "Read",
-      "Glob",
-      "Grep",
-      "WebSearch",
-      "WebFetch",
-      "Agent",
-      "TodoWrite",
-      "NotebookEdit",
-      "Skill"
-    ],
-    "deny": [
-      "Bash(git push --force*)",
-      "Bash(git push -f*)",
-      "Bash(git reset --hard*)",
-      "Bash(git clean -f*)",
-      "Bash(git branch -D*)"
-    ]
-  },
   "hooks": {
     "PostToolUse": [
       {
